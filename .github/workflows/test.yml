@@ -1,0 +1,25 @@
+name: Install test
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel, ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Homebrew/actions/setup-homebrew@main
+      - name: Install and test the formula from this tap
+        run: |
+          brew tap | grep -qx noycedev/noyce || brew tap noycedev/noyce "$GITHUB_WORKSPACE"
+          brew install noycedev/noyce/noyce
+          brew test noycedev/noyce/noyce
+          noyce --version
+          brew uninstall noycedev/noyce/noyce
