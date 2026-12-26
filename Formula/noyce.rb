@@ -2,28 +2,28 @@
 class Noyce < Formula
   desc "Open-source Agentic Development Environment"
   homepage "https://noyce.dev"
-  version "2.5.2"
+  version "2.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/NoyceDev/noyce/releases/download/v2.5.2/noyce-v2.5.2-darwin-aarch64.tar.gz"
-      sha256 "e7d0cda28f1062dddc1da4246d03fb7c3c7402d509fc5fdb8649322ba47e135a"
+      url "https://github.com/NoyceDev/noyce/releases/download/v2.6.0/noyce-v2.6.0-darwin-aarch64.tar.gz"
+      sha256 "9294b3972992eedccfac0a627ad5734e491571884c5e8c72ad42a132b2ac8e30"
     end
     on_intel do
-      url "https://github.com/NoyceDev/noyce/releases/download/v2.5.2/noyce-v2.5.2-darwin-x86_64.tar.gz"
-      sha256 "893cc6268b07d8cd0b51092a5d0a97992bc956800688c35789d5dbac21981ae6"
+      url "https://github.com/NoyceDev/noyce/releases/download/v2.6.0/noyce-v2.6.0-darwin-x86_64.tar.gz"
+      sha256 "e35a9164f2f6309c84a06c987e9621209b2fe93e95bcfd4109531e7ee571bbfc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NoyceDev/noyce/releases/download/v2.5.2/noyce-v2.5.2-linux-aarch64.tar.gz"
-      sha256 "de170a05b202c61bd5a5c8913abecf76eb2d19f7d73ad8b2af4ad86a0e1030ce"
+      url "https://github.com/NoyceDev/noyce/releases/download/v2.6.0/noyce-v2.6.0-linux-aarch64.tar.gz"
+      sha256 "e4a468ad619af9c3b25ce31ddb155c8b5dfbabf5215baae0e3281b75054db171"
     end
     on_intel do
-      url "https://github.com/NoyceDev/noyce/releases/download/v2.5.2/noyce-v2.5.2-linux-x86_64.tar.gz"
-      sha256 "cec5d3565a5864f85da70457fcc8b3bd4bf9dfa0f271c1514d5db46106c1987a"
+      url "https://github.com/NoyceDev/noyce/releases/download/v2.6.0/noyce-v2.6.0-linux-x86_64.tar.gz"
+      sha256 "333c92b7fdc72538e125c1112ad50313e758a9145dbeee7a44f414fe0bc9507f"
     end
   end
 
